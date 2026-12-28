@@ -1,0 +1,21 @@
+# Data core options (track D). Sourced from main/Kconfig.projbuild.
+
+menu "CYGM 3.5 data core"
+
+    config CYGM_HEARTBEAT
+        bool "Device heartbeat to the project server (not available in Stage 2)"
+        default n
+        help
+            Reserved for Stage 4, which decides the endpoint and the payload. Nothing is
+            ported behind this option yet, and enabling it stops the build so no image can
+            reach the shipped fleet's endpoints by accident.
+
+    config CYGM_SELFTEST
+        bool "Build core_selftest() (device-side checks of the timezone rules)"
+        default n
+        help
+            Adds core_selftest(), which runs the timezone and DST checks against the
+            device's own C library and prints PASS/FAIL lines. The bench console
+            calls it; nothing runs it automatically.
+
+endmenu

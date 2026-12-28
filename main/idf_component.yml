@@ -1,0 +1,12 @@
+dependencies:
+  idf: ">=5.5.2"
+  espressif/esp_lcd_axs15231b: "==2.1.1"
+  espressif/esp_lcd_touch: "^1.2.1"
+  espressif/esp_lvgl_port: "==2.9.0"
+  # Exact pin, not a range: esp_lvgl_port asks for >=8,<10, and lvgl 9.6 added
+  # optional dependencies gated on LV_USE_* symbols that 8.4 does not define.
+  # Given a range, the solver reads those rules and the configure step fails
+  # with "Missing required kconfig option after retry".
+  lvgl/lvgl: "==8.4.0"
+  # track D: the glucose history file on the `storage` partition.
+  joltwallet/littlefs: "==1.23.1"

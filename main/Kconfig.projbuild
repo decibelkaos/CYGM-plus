@@ -1,0 +1,48 @@
+menu "CYGM 3.5 build compatibility"
+
+    # The registry metadata for lvgl 9.x gates optional dependencies on these
+    # LVGL 9 symbols. LVGL 8.4 does not define them, and the component manager
+    # stops the configure step when an if-clause names an unknown symbol, even
+    # though 8.4.0 is pinned. Defining them as off satisfies the check; nothing
+    # in LVGL 8.4 reads them.
+    config LV_USE_LIBPNG
+        bool "LVGL 9 libpng flag (unused with LVGL 8.4)"
+        default n
+    config LV_USE_LIBJPEG_TURBO
+        bool "LVGL 9 libjpeg-turbo flag (unused with LVGL 8.4)"
+        default n
+    config LV_USE_LZ4
+        bool "LVGL 9 lz4 flag (unused with LVGL 8.4)"
+        default n
+
+endmenu
+
+menu "CYGM 3.5 application"
+
+    config CYGM_MODEL_FAKE
+        bool "Synthetic glucose model (no network), for UI work"
+        default y
+        help
+            Builds model/model_fake.c as the implementation of cygm_model.h. The data
+            core replaces it; turn this off once the real core is linked.
+
+    config CYGM_VOICE
+        bool "Spoken weather (voice bank in flash)"
+        default n
+        help
+            Builds the voice module that implements cygm_speak_weather(). With this off the
+            call only logs, so every other build still links.
+
+    config CYGM_BENCH_CONSOLE
+        bool "Bench console commands (test, override and measurement commands)"
+        default y
+        help
+            On, the USB console offers every bench command: screen and weather overrides, test cards,
+            alarm tests, the memory bench, settings writes, resets. Off, it answers only help, info,
+            status and the website's read-only live, sd ls and sd cat. A Release-stage build
+            (main/version.h) must have it off; main/CMakeLists.txt stops the build otherwise.
+
+endmenu
+
+# track D: the data core's options live in its own directory.
+rsource "core/Kconfig.core"

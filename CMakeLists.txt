@@ -1,0 +1,36 @@
+cmake_minimum_required(VERSION 3.16)
+
+# PROJECT_VER (the app descriptor's version, printed at boot) is assembled from main/version.h the
+# way CYGM_VERSION_STRING is. A field that is missing, repeated or malformed stops the build: IDF
+# would otherwise fall back to `git describe` and the two would disagree.
+set(cygm_version_h "${CMAKE_CURRENT_LIST_DIR}/main/version.h")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${cygm_version_h}")
+file(STRINGS "${cygm_version_h}" cygm_version_lines REGEX "^#define CYGM_VERSION_")
+foreach(field MAJOR MINOR PATCH DATE STAGE)
+    if(field STREQUAL "DATE")
+        set(value_re "\"([0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9])\"")
+    elseif(field STREQUAL "STAGE")
+        set(value_re "\"(Alpha|Beta|Release)\"")
+    else()
+        set(value_re "([0-9]+)")
+    endif()
+    set(hits 0)
+    foreach(line IN LISTS cygm_version_lines)
+        if(line MATCHES "^#define CYGM_VERSION_${field}[ \t]")
+            math(EXPR hits "${hits} + 1")
+            if(line MATCHES "^#define CYGM_VERSION_${field}[ \t]+${value_re}[ \t]*(//.*)?$")
+                set(cygm_version_${field} "${CMAKE_MATCH_1}")
+            endif()
+        endif()
+    endforeach()
+    if(NOT hits EQUAL 1 OR NOT DEFINED cygm_version_${field})
+        message(FATAL_ERROR "main/version.h: CYGM_VERSION_${field} must be defined exactly once as ${value_re}")
+    endif()
+endforeach()
+set(PROJECT_VER "${cygm_version_MAJOR}.${cygm_version_MINOR}.${cygm_version_PATCH}.${cygm_version_DATE}.${cygm_version_STAGE}")
+message(STATUS "CYGM firmware version ${PROJECT_VER} (main/version.h)")
+
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+# Build only main and what it requires, not every IDF component.
+idf_build_set_property(MINIMAL_BUILD ON)
+project(cygm35)

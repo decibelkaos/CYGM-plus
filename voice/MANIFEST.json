@@ -1,0 +1,1131 @@
+{
+  "format": "see main/audio/voice_bank.h",
+  "voice": "en_US-ljspeech-high",
+  "model_sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a",
+  "engine_version": "piper-tts 1.8.0",
+  "parameters": {
+    "length_scale": 1.15,
+    "noise_scale": "voice default 0.667",
+    "noise_w": "voice default 0.333",
+    "sample_rate": 16000,
+    "peak_dbfs": -12.0,
+    "trim_db_below_peak": -45.0,
+    "pad_ms": 30,
+    "resample": "FFT, brick-wall at 8 kHz"
+  },
+  "licence": {
+    "summary": "Public domain voice, public domain training data: the generated audio may be redistributed and used commercially without restriction.",
+    "dataset": {
+      "name": "LJ Speech Dataset",
+      "url": "https://keithito.com/LJ-Speech-Dataset/",
+      "quote": "This dataset is in the public domain in the US (and most likely other countries as well). There are no restrictions on its use. ... The audio was recorded in 2016-17 by the LibriVox project and is also in the public domain."
+    },
+    "model_card": {
+      "url": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD",
+      "quote": "License: public domain ... Trained from scratch for 1000 epochs on medium quality settings using the LJ Speech dataset."
+    },
+    "trainer": {
+      "url": "https://brycebeattie.com/files/tts/",
+      "quote": "Listing for LJSpeech (high): 'License: public domain'. Statement for the whole page: 'Feel free to use these for any legal and ethical purpose.'"
+    },
+    "repository": {
+      "url": "https://huggingface.co/rhasspy/piper-voices",
+      "quote": "README front matter: license: mit"
+    },
+    "engine": {
+      "name": "piper-tts",
+      "licence": "GPL-3.0-or-later (PyPI metadata)",
+      "note": "Run on the PC as a separate program to synthesise the clips; no engine code is in this tool, the firmware or the bank. Only its audio output ships."
+    }
+  },
+  "bank": {
+    "bytes": 628190,
+    "crc32": "2a876f08",
+    "vocab_crc32": "02525ef0",
+    "clips": 106,
+    "total_samples": 1253739,
+    "total_ms": 78359,
+    "pcm_bytes_when_decoded": 2507478
+  },
+  "clips": [
+    {
+      "id": 0,
+      "name": "zero",
+      "text": "zero.",
+      "samples": 11009,
+      "ms": 688,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.8,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 1,
+      "name": "one",
+      "text": "one.",
+      "samples": 5906,
+      "ms": 369,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 25.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 2,
+      "name": "two",
+      "text": "two.",
+      "samples": 7971,
+      "ms": 498,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 25.8,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 3,
+      "name": "three",
+      "text": "three.",
+      "samples": 6822,
+      "ms": 426,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 24.6,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 4,
+      "name": "four",
+      "text": "four.",
+      "samples": 7641,
+      "ms": 478,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 30.4,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 5,
+      "name": "five",
+      "text": "five.",
+      "samples": 7378,
+      "ms": 461,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 6,
+      "name": "six",
+      "text": "six.",
+      "samples": 13721,
+      "ms": 858,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.1,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 7,
+      "name": "seven",
+      "text": "seven.",
+      "samples": 10299,
+      "ms": 644,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.2,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 8,
+      "name": "eight",
+      "text": "eight.",
+      "samples": 8573,
+      "ms": 536,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 9,
+      "name": "nine",
+      "text": "nine.",
+      "samples": 8791,
+      "ms": 549,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 13.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 10,
+      "name": "ten",
+      "text": "ten.",
+      "samples": 8914,
+      "ms": 557,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 15.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 11,
+      "name": "eleven",
+      "text": "eleven.",
+      "samples": 10252,
+      "ms": 641,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 12,
+      "name": "twelve",
+      "text": "twelve.",
+      "samples": 9250,
+      "ms": 578,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 13,
+      "name": "thirteen",
+      "text": "thirteen.",
+      "samples": 13751,
+      "ms": 859,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.2,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 14,
+      "name": "fourteen",
+      "text": "fourteen.",
+      "samples": 13806,
+      "ms": 863,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.5,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 15,
+      "name": "fifteen",
+      "text": "fifteen.",
+      "samples": 12429,
+      "ms": 777,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 16,
+      "name": "sixteen",
+      "text": "sixteen.",
+      "samples": 15052,
+      "ms": 941,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.5,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 17,
+      "name": "seventeen",
+      "text": "seventeen.",
+      "samples": 15066,
+      "ms": 942,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 18,
+      "name": "eighteen",
+      "text": "eighteen.",
+      "samples": 13187,
+      "ms": 824,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 19,
+      "name": "nineteen",
+      "text": "nineteen.",
+      "samples": 11710,
+      "ms": 732,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.5,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 20,
+      "name": "twenty",
+      "text": "twenty.",
+      "samples": 10249,
+      "ms": 641,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.7,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 21,
+      "name": "thirty",
+      "text": "thirty.",
+      "samples": 9665,
+      "ms": 604,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 27.8,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 22,
+      "name": "forty",
+      "text": "forty.",
+      "samples": 7259,
+      "ms": 454,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 28.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 23,
+      "name": "fifty",
+      "text": "fifty.",
+      "samples": 7725,
+      "ms": 483,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.5,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 24,
+      "name": "sixty",
+      "text": "sixty.",
+      "samples": 13312,
+      "ms": 832,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.1,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 25,
+      "name": "seventy",
+      "text": "seventy.",
+      "samples": 12274,
+      "ms": 767,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.4,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 26,
+      "name": "eighty",
+      "text": "eighty.",
+      "samples": 9677,
+      "ms": 605,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 22.8,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 27,
+      "name": "ninety",
+      "text": "ninety.",
+      "samples": 8960,
+      "ms": 560,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 28,
+      "name": "hundred",
+      "text": "hundred.",
+      "samples": 9646,
+      "ms": 603,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 29,
+      "name": "minus",
+      "text": "minus.",
+      "samples": 14876,
+      "ms": 930,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 30,
+      "name": "clear",
+      "text": "clear.",
+      "samples": 9442,
+      "ms": 590,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 24.6,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 31,
+      "name": "partly_cloudy",
+      "text": "partly cloudy.",
+      "samples": 17470,
+      "ms": 1092,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.3,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 32,
+      "name": "cloudy",
+      "text": "cloudy.",
+      "samples": 8924,
+      "ms": 558,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.1,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 33,
+      "name": "rain",
+      "text": "rain.",
+      "samples": 10289,
+      "ms": 643,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.2,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 34,
+      "name": "snow",
+      "text": "snow.",
+      "samples": 10992,
+      "ms": 687,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 35,
+      "name": "thunderstorm",
+      "text": "thunderstorm.",
+      "samples": 14770,
+      "ms": 923,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.1,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 36,
+      "name": "fog",
+      "text": "fog.",
+      "samples": 4651,
+      "ms": 291,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.4,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 37,
+      "name": "freezing_rain",
+      "text": "freezing rain.",
+      "samples": 19221,
+      "ms": 1201,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 38,
+      "name": "currently",
+      "text": "currently,",
+      "samples": 11867,
+      "ms": 742,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 25.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 39,
+      "name": "degrees",
+      "text": "degrees.",
+      "samples": 15518,
+      "ms": 970,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.4,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 40,
+      "name": "degree",
+      "text": "degree.",
+      "samples": 11611,
+      "ms": 726,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.5,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 41,
+      "name": "and",
+      "text": "and",
+      "samples": 7880,
+      "ms": 492,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 14.9,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 42,
+      "name": "todays_high",
+      "text": "today's high,",
+      "samples": 16549,
+      "ms": 1034,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.6,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 43,
+      "name": "low",
+      "text": "low,",
+      "samples": 6117,
+      "ms": 382,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 30.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 44,
+      "name": "not_available",
+      "text": "weather is not available.",
+      "samples": 21576,
+      "ms": 1348,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.0,
+      "made": "bank 4180798f"
+    },
+    {
+      "id": 45,
+      "name": "the_time_is_currently",
+      "text": "the time is currently,",
+      "samples": 21534,
+      "ms": 1346,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.6,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 46,
+      "name": "on",
+      "text": "on",
+      "samples": 7596,
+      "ms": 475,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 47,
+      "name": "the",
+      "text": "the",
+      "samples": 4077,
+      "ms": 255,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 25.7,
+      "made": "2026-11-07",
+      "take": "best of 6 takes by a speech-to-text check of whole sentences: heard in 2 of 3, the earlier take in 0 of 3"
+    },
+    {
+      "id": 48,
+      "name": "of",
+      "text": "of",
+      "samples": 7333,
+      "ms": 458,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.8,
+      "made": "2026-11-07",
+      "take": "best of 6 takes by a speech-to-text check of whole sentences: heard in 1 of 3, the earlier take in 0 of 3"
+    },
+    {
+      "id": 49,
+      "name": "a_m",
+      "text": "a.m.",
+      "samples": 10512,
+      "ms": 657,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.8,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 50,
+      "name": "p_m",
+      "text": "p.m.",
+      "samples": 9864,
+      "ms": 616,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.5,
+      "made": "2026-11-07",
+      "take": "best of 6 takes by a speech-to-text check of whole sentences: heard in 3 of 3, the earlier take in 0 of 3"
+    },
+    {
+      "id": 51,
+      "name": "oclock",
+      "text": "o'clock.",
+      "samples": 12266,
+      "ms": 767,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.4,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 52,
+      "name": "oh",
+      "text": "oh",
+      "samples": 7050,
+      "ms": 441,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 27.0,
+      "made": "2026-11-07",
+      "take": "best of 6 takes by a speech-to-text check of whole sentences: heard in 2 of 3, the earlier take in 1 of 3"
+    },
+    {
+      "id": 53,
+      "name": "sunday",
+      "text": "Sunday,",
+      "samples": 12473,
+      "ms": 780,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 54,
+      "name": "monday",
+      "text": "Monday,",
+      "samples": 9707,
+      "ms": 607,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 55,
+      "name": "tuesday",
+      "text": "Tuesday,",
+      "samples": 13709,
+      "ms": 857,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 56,
+      "name": "wednesday",
+      "text": "Wednesday,",
+      "samples": 12799,
+      "ms": 800,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 57,
+      "name": "thursday",
+      "text": "Thursday,",
+      "samples": 11703,
+      "ms": 731,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.5,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 58,
+      "name": "friday",
+      "text": "Friday,",
+      "samples": 11617,
+      "ms": 726,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.8,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 59,
+      "name": "saturday",
+      "text": "Saturday,",
+      "samples": 15724,
+      "ms": 983,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.3,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 60,
+      "name": "january",
+      "text": "January.",
+      "samples": 12725,
+      "ms": 795,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 61,
+      "name": "february",
+      "text": "February.",
+      "samples": 13312,
+      "ms": 832,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 22.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 62,
+      "name": "march",
+      "text": "March.",
+      "samples": 13157,
+      "ms": 822,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.5,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 63,
+      "name": "april",
+      "text": "April.",
+      "samples": 10458,
+      "ms": 654,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 64,
+      "name": "may",
+      "text": "May,",
+      "samples": 7562,
+      "ms": 473,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.9,
+      "made": "2026-11-07",
+      "take": "best of 10 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 0 of 2; the text became 'May,' (none of 7 'May.' takes was heard as May; the 3 'May,' takes in 6 of 6)"
+    },
+    {
+      "id": 65,
+      "name": "june",
+      "text": "June.",
+      "samples": 8740,
+      "ms": 546,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 28.1,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 66,
+      "name": "july",
+      "text": "July.",
+      "samples": 11186,
+      "ms": 699,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 67,
+      "name": "august",
+      "text": "August.",
+      "samples": 12478,
+      "ms": 780,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.8,
+      "made": "2026-11-07",
+      "take": "best of 3 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 68,
+      "name": "september",
+      "text": "September.",
+      "samples": 16302,
+      "ms": 1019,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.5,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 69,
+      "name": "october",
+      "text": "October.",
+      "samples": 14232,
+      "ms": 890,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 27.4,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 70,
+      "name": "november",
+      "text": "November.",
+      "samples": 12480,
+      "ms": 780,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.5,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 71,
+      "name": "december",
+      "text": "December.",
+      "samples": 11750,
+      "ms": 734,
+      "peak_dbfs": -13.01,
+      "adpcm_snr_db": 16.2,
+      "made": "2026-11-07",
+      "scaled_db": -1.01
+    },
+    {
+      "id": 72,
+      "name": "first",
+      "text": "first.",
+      "samples": 10475,
+      "ms": 655,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 73,
+      "name": "second",
+      "text": "second.",
+      "samples": 12767,
+      "ms": 798,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.6,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 74,
+      "name": "third",
+      "text": "third.",
+      "samples": 8390,
+      "ms": 524,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 28.5,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 75,
+      "name": "fourth",
+      "text": "fourth.",
+      "samples": 8296,
+      "ms": 518,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 31.8,
+      "made": "2026-11-07",
+      "take": "best of 7 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 1 of 2"
+    },
+    {
+      "id": 76,
+      "name": "fifth",
+      "text": "fifth.",
+      "samples": 7124,
+      "ms": 445,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.3,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 77,
+      "name": "sixth",
+      "text": "sixth.",
+      "samples": 13407,
+      "ms": 838,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.4,
+      "made": "2026-11-07",
+      "take": "best of 7 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 78,
+      "name": "seventh",
+      "text": "seventh.",
+      "samples": 11611,
+      "ms": 726,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.5,
+      "made": "2026-11-07",
+      "take": "best of 3 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 79,
+      "name": "eighth",
+      "text": "eighth.",
+      "samples": 8609,
+      "ms": 538,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 22.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 80,
+      "name": "ninth",
+      "text": "ninth.",
+      "samples": 6695,
+      "ms": 418,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.7,
+      "made": "2026-11-07",
+      "take": "best of 3 takes by a speech-to-text check of whole sentences: heard in 1 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 81,
+      "name": "tenth",
+      "text": "tenth.",
+      "samples": 7767,
+      "ms": 485,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 15.2,
+      "made": "2026-11-07",
+      "take": "best of 7 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 1 of 2"
+    },
+    {
+      "id": 82,
+      "name": "eleventh",
+      "text": "eleventh.",
+      "samples": 11095,
+      "ms": 693,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.9,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 83,
+      "name": "twelfth",
+      "text": "twelfth.",
+      "samples": 8455,
+      "ms": 528,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 84,
+      "name": "thirteenth",
+      "text": "thirteenth.",
+      "samples": 12058,
+      "ms": 754,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 85,
+      "name": "fourteenth",
+      "text": "fourteenth.",
+      "samples": 11690,
+      "ms": 731,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 28.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 86,
+      "name": "fifteenth",
+      "text": "fifteenth.",
+      "samples": 12485,
+      "ms": 780,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 22.8,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 87,
+      "name": "sixteenth",
+      "text": "sixteenth.",
+      "samples": 13777,
+      "ms": 861,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 16.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 88,
+      "name": "seventeenth",
+      "text": "seventeenth.",
+      "samples": 14224,
+      "ms": 889,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 89,
+      "name": "eighteenth",
+      "text": "eighteenth.",
+      "samples": 11113,
+      "ms": 695,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.3,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 90,
+      "name": "nineteenth",
+      "text": "nineteenth.",
+      "samples": 9270,
+      "ms": 579,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.7,
+      "made": "2026-11-07",
+      "take": "best of 10 takes by a speech-to-text check of whole sentences: heard in 1 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 91,
+      "name": "twentieth",
+      "text": "twentieth.",
+      "samples": 10098,
+      "ms": 631,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.6,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 92,
+      "name": "twenty_first",
+      "text": "twenty-first.",
+      "samples": 17318,
+      "ms": 1082,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.1,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 93,
+      "name": "twenty_second",
+      "text": "twenty-second.",
+      "samples": 18984,
+      "ms": 1186,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.4,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 94,
+      "name": "twenty_third",
+      "text": "twenty-third.",
+      "samples": 15644,
+      "ms": 978,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 25.3,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 95,
+      "name": "twenty_fourth",
+      "text": "twenty-fourth.",
+      "samples": 14990,
+      "ms": 937,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 19.4,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 96,
+      "name": "twenty_fifth",
+      "text": "twenty-fifth.",
+      "samples": 13502,
+      "ms": 844,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 20.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 97,
+      "name": "twenty_sixth",
+      "text": "twenty-sixth.",
+      "samples": 18574,
+      "ms": 1161,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 17.2,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 98,
+      "name": "twenty_seventh",
+      "text": "twenty-seventh.",
+      "samples": 15299,
+      "ms": 956,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.5,
+      "made": "2026-11-07",
+      "take": "best of 3 takes by a speech-to-text check of whole sentences: heard in 2 of 2, the earlier take in 0 of 2"
+    },
+    {
+      "id": 99,
+      "name": "twenty_eighth",
+      "text": "twenty-eighth.",
+      "samples": 14138,
+      "ms": 884,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 21.0,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 100,
+      "name": "twenty_ninth",
+      "text": "twenty-ninth.",
+      "samples": 14693,
+      "ms": 918,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.7,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 101,
+      "name": "thirtieth",
+      "text": "thirtieth.",
+      "samples": 10755,
+      "ms": 672,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 26.3,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 102,
+      "name": "thirty_first",
+      "text": "thirty-first.",
+      "samples": 17663,
+      "ms": 1104,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 23.1,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 103,
+      "name": "the_weather_is_currently",
+      "text": "the weather is currently,",
+      "samples": 22240,
+      "ms": 1390,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 24.8,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 104,
+      "name": "tonights_low",
+      "text": "tonight's low,",
+      "samples": 16414,
+      "ms": 1026,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 18.6,
+      "made": "2026-11-07"
+    },
+    {
+      "id": 105,
+      "name": "tomorrows_high",
+      "text": "tomorrow's high,",
+      "samples": 19725,
+      "ms": 1233,
+      "peak_dbfs": -12.0,
+      "adpcm_snr_db": 22.8,
+      "made": "2026-11-07"
+    }
+  ],
+  "kept": {
+    "clips": 101,
+    "decoded_peak_cap": 8860,
+    "note": "a clip's 'made' is the date it was synthesised, or the bank whose bytes it kept; every clip made later is capped at the kept clips' loudest sample"
+  }
+}

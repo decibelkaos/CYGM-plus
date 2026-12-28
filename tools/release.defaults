@@ -1,0 +1,7 @@
+# Overlay for a Release-stage build (main/version.h stage "Release"), which main/CMakeLists.txt refuses
+# with the bench console or the UART core dump on. Build into its own directory so the bench build/ keeps
+# its console:
+#   idf.py -B build_release -D SDKCONFIG=build_release/sdkconfig -D "SDKCONFIG_DEFAULTS=sdkconfig.defaults;tools/release.defaults" build
+# CONFIG_CYGM_BENCH_CONSOLE is not set
+# CONFIG_ESP_COREDUMP_ENABLE_TO_UART is not set
+CONFIG_ESP_COREDUMP_ENABLE_TO_NONE=y
