@@ -21,10 +21,10 @@ menu "CYGM 3.5 application"
 
     config CYGM_MODEL_FAKE
         bool "Synthetic glucose model (no network), for UI work"
-        default y
+        default n
         help
-            Builds model/model_fake.c as the implementation of cygm_model.h. The data
-            core replaces it; turn this off once the real core is linked.
+            Replaces the data core with invented readings, for screen work on the bench only.
+            A Release-stage build must have it off, and the public source does not carry it.
 
     config CYGM_VOICE
         bool "Spoken weather (voice bank in flash)"

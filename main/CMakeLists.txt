@@ -46,6 +46,10 @@ idf_component_register(
         # UI track: append below, marked "track U".
 )
 
+if(CONFIG_CYGM_MODEL_FAKE AND NOT EXISTS "${CMAKE_CURRENT_LIST_DIR}/model/model_fake.c")
+    message(FATAL_ERROR "CONFIG_CYGM_MODEL_FAKE is a bench option and its files are not in this source tree.")
+endif()
+
 # track D: cJSON recurses once per nesting level, so an adversarial document can run a task's
 # stack out long before cJSON's default limit of 1000. 16 is above the deepest document any
 # provider, the weather service or the geocoder sends. Carried over from the shipped firmware.
@@ -73,6 +77,9 @@ if(CONFIG_MBEDTLS_CUSTOM_CERTIFICATE_BUNDLE AND NOT cygm_bin_name STREQUAL "buil
 endif()
 idf_build_get_property(cygm_ver PROJECT_VER)
 if(cygm_ver MATCHES "[.]Release$")
+    if(CONFIG_CYGM_MODEL_FAKE)
+        message(FATAL_ERROR "A Release build must never show invented readings: CONFIG_CYGM_MODEL_FAKE must be off.")
+    endif()
     if(CONFIG_CYGM_BENCH_CONSOLE)
         message(FATAL_ERROR "A Release build must have CONFIG_CYGM_BENCH_CONSOLE off.")
     endif()
